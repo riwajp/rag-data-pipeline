@@ -1,0 +1,15 @@
+[project]
+name = "data-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "docling>=2.64.0",
+    "google-genai>=1.53.0",
+    "markdown>=3.10",
+    "markdownify>=1.2.2",
+    "openai>=2.9.0",
+    "python-dotenv>=1.2.1",
+]
